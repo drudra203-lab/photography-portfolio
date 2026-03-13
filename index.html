@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lens & Light — Photography Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Noise texture overlay -->
+    <div class="noise"></div>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-logo">R<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#work" class="active">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+      <p class="hero-eyebrow">Photography Portfolio</p>
+      <h1 class="hero-title">Captured <em>moments</em>,<br />kept forever.</h1>
+      <p class="hero-sub">
+        A personal collection of landscapes, cities, and light.
+      </p>
+      <div class="hero-line"></div>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="urban">Urban</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <main class="gallery" id="work">
+      <div class="card" data-category="nature">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/Sunset Over the Hills.jpg"
+            alt="Sunset Over the Hills"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Nature</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>Sunset Over the Hills</h2>
+            <span class="card-num">01</span>
+          </div>
+          <p>
+            Captured during a <em>weekend hike</em> — the golden hour colors
+            were absolutely unreal.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★★</div>
+            <span class="label">Stunning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-category="nature">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/Misty Forest Road.jpg"
+            alt="Misty Forest Road"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Nature</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>Misty Forest Road</h2>
+            <span class="card-num">02</span>
+          </div>
+          <p>
+            Dawn light through ancient trees. Pure <em>silence</em> and
+            stillness in every frame.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★★</div>
+            <span class="label">Ethereal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-category="urban">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/City Lights at Night.jpg"
+            alt="City Lights at Night"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Urban</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>City Lights at Night</h2>
+            <span class="card-num">03</span>
+          </div>
+          <p>
+            Downtown skyline glowing — <em>vibrant</em> energy and a thousand
+            tiny stories below.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★</div>
+            <span class="label">Vivid</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-category="urban">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/Glass & Sky.jpg"
+            alt="Glass & Sky"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Urban</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>Glass & Sky</h2>
+            <span class="card-num">04</span>
+          </div>
+          <p>
+            Modern glass mirroring the clouds — the building feels like it's
+            <em>breathing</em>.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★</div>
+            <span class="label">Bold</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-category="nature">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/Starry Night Sky.jpg"
+            alt="Starry Night Sky"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Nature</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>Starry Night Sky</h2>
+            <span class="card-num">05</span>
+          </div>
+          <p>
+            Far from city lights — the Milky Way stretching across the sky like
+            <em>spilled ink</em>.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★★</div>
+            <span class="label">Breathtaking</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-category="urban">
+        <div class="img-wrap">
+          <img
+            src="/project1/resources/Tokyo at Dusk.jpg"
+            alt="Tokyo Street"
+            loading="lazy"
+          />
+          <div class="img-overlay">
+            <span class="overlay-tag">Urban</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <h2>Tokyo at Dusk</h2>
+            <span class="card-num">06</span>
+          </div>
+          <p>
+            Rush hour in the city that never sleeps — neon reflections on
+            <em>wet pavement</em>.
+          </p>
+          <div class="card-footer">
+            <div class="stars">★★★★★</div>
+            <span class="label">Iconic</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- ── ABOUT SECTION ── -->
+    <section class="about reveal" id="about">
+      <div class="about-inner">
+        <div class="about-left">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">
+            The person<br /><em>behind the lens</em>
+          </h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-right">
+          <p class="about-bio">
+            Hi, I'm <strong>Rudra</strong> — a passionate photographer and Full
+            Stack developer. I believe every frame holds a story waiting to be
+            told.
+          </p>
+          <p class="about-bio">
+            My photography spans across landscapes, urban architecture, and
+            night skies. I chase light — golden hour, city glow, and the quiet
+            magic of dawn. Each shot is a moment I never want to forget.
+          </p>
+
+          <div class="about-skills">
+            <div class="skill-item">
+              <span class="skill-label">Photography</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-label">Photo Editing</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-label">Full Stack Development</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 75%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-label">HTML & CSS</span>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-tags">
+            <span class="tag">Landscape</span>
+            <span class="tag">Urban</span>
+            <span class="tag">Night Sky</span>
+            <span class="tag">Golden Hour</span>
+            <span class="tag">Lightroom</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ── -->
+    <section class="contact reveal" id="contact">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Let's work<br /><em>together</em></h2>
+          <div class="section-line"></div>
+          <p class="contact-desc">
+            Have a project in mind? Want to collaborate or just say hello? My
+            inbox is always open.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:drudra203@gmail.com" class="contact-link">
+              <span class="contact-icon">✉</span>
+              <span>drudra203@gmail.com</span>
+            </a>
+            <a
+              href="https://www.instagram.com/ig_r_u_d_r_a_____?igsh=MTM0aDk1ZDQwbnEwbQ=="
+              target="_blank"
+              class="contact-link"
+            >
+              <span class="contact-icon">◈</span>
+              <span>@ig_r_u_d_r_a_____</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rudra-dixit-977b97396?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              class="contact-link"
+            >
+              <span class="contact-icon">◉</span>
+              <span>linkedin.com/in/rudra</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              Send Message <span>→</span>
+            </button>
+            <p class="form-success" id="formSuccess">
+              ✓ Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        © 2026 · Photography by <strong>Rudra</strong> · All rights reserved
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
